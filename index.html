@@ -71,6 +71,7 @@ h1{font-weight:800;font-size:clamp(2.6rem,6.2vw,5rem);line-height:.98;margin:0 0
 .go:hover{filter:brightness(1.07)}
 .go:active{transform:translateY(5px);box-shadow:0 1px 0 #a86c00}
 .box .go{width:100%;margin-top:22px}
+.xl{display:block;text-align:center;margin-top:20px;color:#ffd58a;font-weight:600;text-underline-offset:4px}
 
 /* play */
 #play{flex:1;display:flex;flex-direction:column;gap:14px}
@@ -221,6 +222,7 @@ body.bad .after strong{color:#ff9a90}
     <h2><label for="name">പേര് അല്ലെങ്കിൽ ടീം (വേണമെങ്കിൽ)</label></h2>
     <input id="name" maxlength="30" autocomplete="off" placeholder="ഉദാ: Team A">
     <button class="go" id="go">തുടങ്ങാം</button>
+    <a class="xl" id="xl" href="https://just4yaseer-dot.github.io/sociology-quiz/questions.html">എല്ലാ മാർക്കിന്റെയും ചോദ്യങ്ങൾ കാണാം</a>
   </div>
 </main>
 
@@ -313,13 +315,13 @@ const Q=[
 {c:6,y:"2025 Mar",e:"Cooperation can be divided into two – enforced cooperation and ______ cooperation.",m:"സഹകരണത്തെ രണ്ടായി വിഭജിക്കുന്നു: നിർബന്ധിത സഹകരണം, ______ സഹകരണം.",o:[["Voluntary","സ്വമേധയാ ഉള്ള"],["Associative","സംയോജന"],["Material","ഭൗതിക"],["Ascribed","ആരോപിത"]],a:1,n:"സ്വന്തം ഇഷ്ടപ്രകാരം സഹകരിക്കുന്നതാണ് Voluntary cooperation."},
 
 {c:7,y:"2016 Imp",e:"Counter cultures among youth or youth rebellion are examples of ______.",m:"യുവാക്കൾക്കിടയിലെ പ്രതിസംസ്കാരങ്ങൾ അഥവാ യുവ വിപ്ലവം എന്നിവ ______ ന് ഉദാഹരണങ്ങളാണ്.",o:[["Contestation","എതിർപ്പ്"],["Crime","കുറ്റകൃത്യം"],["Violence","ഹിംസ"],["Power","അധികാരം"]],n:"നിലവിലുള്ള രീതികളോടുള്ള വിയോജിപ്പാണ് Contestation."},
-{c:7,y:"2023 Mar",e:"Urban localities sealed off from their surroundings by fences, walls and gates with controlled entry and exit are called ______.",m:"നഗര പ്രദേശങ്ങളിലെ അയൽപക്കങ്ങൾ മതിലുകളും കവാടങ്ങളും നിർമ്മിച്ചുകൊണ്ട് ചുറ്റുപാടുകളിൽ നിന്ന് വേർതിരിഞ്ഞു നിൽക്കുന്നതിനെ ______ എന്ന് പറയുന്നു.",o:[["Gated communities","ബന്ധിത സമുദായം"],["Gentrification","കുലീനവൽക്കരണം"],["Urbanisation","നഗരവൽക്കരണം"]],n:"gate = കവാടം. പേരിൽ തന്നെ ഉത്തരമുണ്ട്."},
+{c:7,y:"2019 Imp · 2022 Mar",e:"Urban localities sealed off from their surroundings by fences, walls and gates with controlled entry and exit are called ______.",m:"നഗര പ്രദേശങ്ങളിലെ അയൽപക്കങ്ങൾ മതിലുകളും കവാടങ്ങളും നിർമ്മിച്ചുകൊണ്ട് ചുറ്റുപാടുകളിൽ നിന്ന് വേർതിരിഞ്ഞു നിൽക്കുന്നതിനെ ______ എന്ന് പറയുന്നു.",o:[["Gated communities","ബന്ധിത സമുദായം"],["Gentrification","കുലീനവൽക്കരണം"],["Urbanisation","നഗരവൽക്കരണം"]],n:"gate = കവാടം. പേരിൽ തന്നെ ഉത്തരമുണ്ട്."},
 {c:7,y:"2022 Imp",e:"The change that takes place slowly in society is ______.",m:"സമൂഹത്തിൽ വളരെ സാവധാനം നടക്കുന്ന മാറ്റത്തെ ______ എന്ന് പറയുന്നു.",o:[["Evolution","പരിണാമം"],["Revolution","വിപ്ലവം"],["Reformative","പരിഷ്കരണം"]],n:"പെട്ടെന്നുള്ള മാറ്റം - Revolution; സാവധാനമുള്ളത് - Evolution."},
 {c:7,y:"2025 Mar",e:"The process of conversion of a previously lower-class neighbourhood into a middle and upper class one is known as ______.",m:"മുമ്പ് താഴ്ന്ന വർഗ്ഗക്കാർ താമസിച്ചിരുന്ന അയൽപക്കം ഇടത്തരം, ഉയർന്ന വർഗ്ഗക്കാരുടേതായി മാറുന്ന പ്രക്രിയയെ ______ എന്ന് വിളിക്കുന്നു.",o:[["Gentrification","കുലീനവൽക്കരണം"],["Stratification","ശ്രേണീകരണം"],["Metropolitan area","മെട്രോപൊളിറ്റൻ പ്രദേശം"],["Ghettoization","ഏക സമുദായവൽക്കരണം"]],n:"gentry = ഉന്നത വർഗ്ഗം."},
 
 {c:8,y:"2020 Imp · 2022 Jan · 2022 Mar · 2024 Mar",e:"Give an example of a man-made environmental disaster from below.",m:"താഴെപ്പറയുന്നവയിൽ നിന്നും മനുഷ്യനിർമ്മിത പാരിസ്ഥിതിക ദുരന്തത്തിന് ഒരുദാഹരണം കണ്ടെത്തുക.",o:[["Bhopal gas tragedy","ഭോപ്പാൽ വാതക ദുരന്തം"],["Tsunami","സുനാമി"],["Landslide","മണ്ണിടിച്ചിൽ"],["Flood","പ്രളയം"]],n:"1984-ൽ യൂണിയൻ കാർബൈഡ് ഫാക്ടറിയിൽ നിന്നുള്ള വിഷവാതക ചോർച്ചയാണ് കാരണം."},
 {c:8,y:"2022 Imp",e:"Odd one out.",m:"ഒറ്റപ്പെട്ടത് തിരഞ്ഞെടുക്കുക.",o:[["Bhopal tragedy","ഭോപ്പാൽ ദുരന്തം"],["Tsunami","സുനാമി"],["Flood","വെള്ളപ്പൊക്കം"]],n:"മറ്റു രണ്ടും പ്രകൃതി ദുരന്തങ്ങളാണ്."},
-{c:8,y:"2022 Mar",e:"From the given items, which is not an environmental problem?",m:"താഴെ തന്നിരിക്കുന്നവയിൽ പാരിസ്ഥിതിക പ്രശ്നമല്ലാത്തത് ഏത്?",o:[["Afforestation","വനവൽക്കരണം"],["Resource depletion","വിഭവശോഷണം"],["Pollution","മലിനീകരണം"],["Global warming","ആഗോളതാപനം"]],n:"മരം നട്ടുവളർത്തുന്നത് പ്രശ്നമല്ല, പരിഹാരമാണ്."},
+{c:8,y:"2023 Mar",e:"From the given items, which is not an environmental problem?",m:"താഴെ തന്നിരിക്കുന്നവയിൽ പാരിസ്ഥിതിക പ്രശ്നമല്ലാത്തത് ഏത്?",o:[["Afforestation","വനവൽക്കരണം"],["Resource depletion","വിഭവശോഷണം"],["Pollution","മലിനീകരണം"],["Global warming","ആഗോളതാപനം"]],n:"മരം നട്ടുവളർത്തുന്നത് പ്രശ്നമല്ല, പരിഹാരമാണ്."},
 {c:8,y:"2024 Mar",e:"One example of a greenhouse gas is ______.",m:"ഹരിതഗൃഹ വാതകങ്ങൾക്ക് ഒരു ഉദാഹരണമാണ് ______.",o:[["Methane","മീഥേയ്ൻ"],["Ozone","ഓസോൺ"],["Oxygen","ഓക്സിജൻ"],["Hydrogen","ഹൈഡ്രജൻ"]],k:2,n:"പരീക്ഷയിൽ Methane എഴുതുക. ഓസോണും ഒരു ഹരിതഗൃഹ വാതകമായതിനാൽ ഇവിടെ രണ്ടും ശരിയായി എടുക്കും."},
 {c:8,y:"2025 Mar",e:"The web of physical and biological systems and processes of which humans are one element is known as ______.",m:"മനുഷ്യർ ഒരു ഘടകമായിരിക്കുന്ന ഭൗതികവും ജൈവികവുമായ സംവിധാനങ്ങളുടെയും പ്രക്രിയകളുടെയും ശൃംഖല ______ എന്നറിയപ്പെടുന്നു.",o:[["Ecology","പരിസ്ഥിതി"],["Culture","സംസ്കാരം"],["Society","സമൂഹം"],["Urbanisation","നഗരവൽക്കരണം"]],a:1,n:"മലകൾ, പുഴകൾ, സസ്യങ്ങൾ, ജന്തുക്കൾ, മനുഷ്യർ - എല്ലാം ഇതിന്റെ ഭാഗമാണ്."},
 
@@ -341,7 +343,7 @@ const Q=[
 {c:10,y:"2020 Imp",e:"Who founded the journal 'Man in India' in 1922?",m:"1922-ൽ 'മാൻ ഇൻ ഇന്ത്യ' എന്ന ആനുകാലിക പ്രസിദ്ധീകരണം തുടങ്ങിയത് ആരാണ്?",o:[P.roy,P.iyer,P.desai,P.ghu],n:"റാഞ്ചിയിൽ അഭിഭാഷകനായിരുന്ന റോയ് പിന്നീട് നരവംശശാസ്ത്രജ്ഞനായി."},
 {c:10,y:"2025 Mar",e:"Sarat Chandra Roy founded the journal ______ in 1922.",m:"ശരത് ചന്ദ്ര റോയ് 1922-ൽ ആരംഭിച്ച ജേർണലാണ് ______.",o:[["Man in India","മാൻ ഇൻ ഇന്ത്യ"],["Sociological Bulletin","സോഷ്യോളജിക്കൽ ബുള്ളറ്റിൻ"],["Young India","യങ് ഇന്ത്യ"],["Harijan","ഹരിജൻ"]],a:1,n:"ഇന്ത്യയിലെ ആദ്യകാല നരവംശശാസ്ത്ര ജേർണലുകളിൽ ഒന്നാണിത്."},
 {c:10,y:"2022 Jan",e:"The term 'dominant caste' was coined by ______.",m:"'പ്രബല ജാതി' എന്ന ആശയം മുന്നോട്ടുവച്ചത് ______ ആണ്.",o:[P.sri,P.ghu,P.desai,P.dp],a:1,n:"സംസ്കൃതവൽക്കരണം (Sanskritisation) എന്ന ആശയവും ശ്രീനിവാസിന്റേതാണ്."},
-{c:10,y:"2022 Mar",e:"______ is considered as the father of institutionalised sociology in India.",m:"സ്ഥാപനവൽകൃത ഇന്ത്യൻ സമൂഹശാസ്ത്രത്തിന്റെ പിതാവ് എന്നറിയപ്പെടുന്നത് ______ ആണ്.",o:[P.ghu,P.dp,P.roy,P.marx],n:"ബോംബെ സർവ്വകലാശാലയിലെ സമൂഹശാസ്ത്ര വിഭാഗത്തെ വളർത്തിയത് ഘുര്യെയാണ്."},
+{c:10,y:"2023 Mar",e:"______ is considered as the father of institutionalised sociology in India.",m:"സ്ഥാപനവൽകൃത ഇന്ത്യൻ സമൂഹശാസ്ത്രത്തിന്റെ പിതാവ് എന്നറിയപ്പെടുന്നത് ______ ആണ്.",o:[P.ghu,P.dp,P.roy,P.marx],n:"ബോംബെ സർവ്വകലാശാലയിലെ സമൂഹശാസ്ത്ര വിഭാഗത്തെ വളർത്തിയത് ഘുര്യെയാണ്."},
 {c:10,y:"2025 Mar",e:"According to D.P. Mukerji, the three principles of change in Indian traditions are shruti, smriti and ______.",m:"ഡി.പി. മുഖർജിയുടെ അഭിപ്രായത്തിൽ ഇന്ത്യൻ പാരമ്പര്യങ്ങളിലെ മാറ്റത്തിന്റെ മൂന്ന് തത്വങ്ങൾ ശ്രുതി, സ്മൃതി, ______ എന്നിവയാണ്.",o:[["Anubhava","അനുഭവം"],["Karma","കർമ്മം"],["Dharma","ധർമ്മം"],["Moksha","മോക്ഷം"]],a:1,n:"ഇവയിൽ വിപ്ലവകരമായ തത്വം അനുഭവമാണ് (വ്യക്തിപരമായ അനുഭവം)."}
 ];
 
@@ -481,6 +483,7 @@ function finish(){
   if(p>=.4)for(let i=0;i<Math.round(5+p*13);i++)later(firework,700+i*430);
 }
 function redraw(){if(!$("start").hidden)garland();else if(G)garland(G.list.length,G.st)}
+if(location.protocol.startsWith("http"))$("xl").href="questions.html";
 chips();garland();
 </script>
 </body>
